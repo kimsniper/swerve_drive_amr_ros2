@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8'?>
+<package format="3">
+  <name>robot_bringup</name>
+  <version>0.0.0</version>
+  <description>robot_bringup package</description>
+  <maintainer email="kim1991mail@gmail.com">Mezael Docoy</maintainer>
+  <license>Apache-2.0</license>
+  <buildtool_depend>ament_cmake</buildtool_depend>
+  <depend>controller_manager</depend>
+  <depend>gazebo_ros</depend>
+  <depend>joint_state_broadcaster</depend>
+  <depend>robot_description</depend>
+  <depend>robot_state_publisher</depend>
+  <exec_depend>rviz2</exec_depend>
+  <exec_depend>robot_mapping</exec_depend>
+  <depend>swerve_drive_controller</depend>
+  <depend>xacro</depend>
+  <test_depend>ament_lint_auto</test_depend>
+  <test_depend>ament_lint_common</test_depend>
+  <exec_depend>robot_control</exec_depend>
+  <exec_depend>robot_sim</exec_depend>
+  <exec_depend>robot_estimation</exec_depend>
+  <exec_depend>robot_navigation</exec_depend>
+  <export>
+    <build_type>ament_cmake</build_type>
+  </export>
+</package>
